@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-04T19:00:27.873Z",
+  "updatedAt": "2026-12-04T20:00:25.572Z",
   "models": {
     "count": 30,
     "items": [
       {
         "id": "Qwen/Qwen4-35B-A3B",
         "author": "Qwen",
-        "likes": 3852,
+        "likes": 3959,
         "downloads": 12,
         "tags": [
           "transformers",
@@ -25,7 +25,7 @@
       {
         "id": "Amazon-FMR/Ergo",
         "author": "Amazon-FMR",
-        "likes": 2182,
+        "likes": 2218,
         "downloads": 10312,
         "tags": [
           "transformers",
@@ -52,7 +52,7 @@
       {
         "id": "baidu/Unlimited-SVG",
         "author": "baidu",
-        "likes": 1742,
+        "likes": 1781,
         "downloads": 20060,
         "tags": [
           "transformers",
@@ -73,7 +73,7 @@
       {
         "id": "unsloth/Qwen4-35B-A3B-GGUF",
         "author": "unsloth",
-        "likes": 1238,
+        "likes": 1298,
         "downloads": 0,
         "tags": [
           "gguf",
@@ -95,7 +95,7 @@
       {
         "id": "thinkingmachines/Inkling-2-Mini",
         "author": "thinkingmachines",
-        "likes": 4110,
+        "likes": 4140,
         "downloads": 300528,
         "tags": [
           "transformers",
@@ -118,7 +118,7 @@
       {
         "id": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
         "author": "prism-ml",
-        "likes": 1200,
+        "likes": 1235,
         "downloads": 962541,
         "tags": [
           "llama.cpp",
@@ -151,7 +151,7 @@
       {
         "id": "kandinskylab/Kandinsky-ImageSR-2.0",
         "author": "kandinskylab",
-        "likes": 692,
+        "likes": 716,
         "downloads": 7870,
         "tags": [
           "diffusers",
@@ -171,7 +171,7 @@
       {
         "id": "ibm-granite/granite-docling-v2-2b",
         "author": "ibm-granite",
-        "likes": 468,
+        "likes": 493,
         "downloads": 6054,
         "tags": [
           "transformers",
@@ -218,7 +218,7 @@
       {
         "id": "Lightricks/LTX-2.5",
         "author": "Lightricks",
-        "likes": 14074,
+        "likes": 14129,
         "downloads": 3030400,
         "tags": [
           "diffusion-single-file",
@@ -258,7 +258,7 @@
       {
         "id": "google/cellgemma-e4b",
         "author": "google",
-        "likes": 470,
+        "likes": 505,
         "downloads": 6108,
         "tags": [
           "transformers",
@@ -282,37 +282,30 @@
         "link": "https://huggingface.co/google/cellgemma-e4b"
       },
       {
-        "id": "mistralai/Mistral-Multimodal-Embed-1B",
-        "author": "mistralai",
-        "likes": 412,
-        "downloads": 5017,
+        "id": "Qwen/Qwen4-35B-A3B-FP8",
+        "author": "Qwen",
+        "likes": 370,
+        "downloads": 10,
         "tags": [
           "transformers",
           "safetensors",
-          "mistral_contrastive",
-          "video-text-retrieval",
-          "text-to-video-retrieval",
-          "image-text-retrieval",
-          "zero-shot-classification",
-          "contrastive",
-          "embeddings",
-          "multilingual",
-          "custom_code",
-          "sentence-transformers",
-          "feature-extraction",
-          "arxiv:2611.40240",
+          "qwen4_moe",
+          "image-text-to-text",
+          "base_model:Qwen/Qwen4-35B-A3B",
+          "base_model:quantized:Qwen/Qwen4-35B-A3B",
           "license:apache-2.0",
           "endpoints_compatible",
+          "fp8",
           "region:us"
         ],
-        "pipeline_tag": "feature-extraction",
+        "pipeline_tag": "image-text-to-text",
         "lastModified": "",
-        "link": "https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B"
+        "link": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8"
       },
       {
         "id": "poseljacob/Inkling-2-Mini-tweet-v5",
         "author": "poseljacob",
-        "likes": 344,
+        "likes": 371,
         "downloads": 0,
         "tags": [
           "safetensors",
@@ -332,127 +325,9 @@
         "link": "https://huggingface.co/poseljacob/Inkling-2-Mini-tweet-v5"
       },
       {
-        "id": "Qwen/Qwen4-35B-A3B-FP8",
-        "author": "Qwen",
-        "likes": 317,
-        "downloads": 10,
-        "tags": [
-          "transformers",
-          "safetensors",
-          "qwen4_moe",
-          "image-text-to-text",
-          "base_model:Qwen/Qwen4-35B-A3B",
-          "base_model:quantized:Qwen/Qwen4-35B-A3B",
-          "license:apache-2.0",
-          "endpoints_compatible",
-          "fp8",
-          "region:us"
-        ],
-        "pipeline_tag": "image-text-to-text",
-        "lastModified": "",
-        "link": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8"
-      },
-      {
-        "id": "Qwen/Qwen3.8-27B",
-        "author": "Qwen",
-        "likes": 20949,
-        "downloads": 4634656,
-        "tags": [
-          "transformers",
-          "safetensors",
-          "qwen3_5",
-          "image-text-to-text",
-          "conversational",
-          "license:apache-2.0",
-          "eval-results",
-          "endpoints_compatible",
-          "deploy:azure",
-          "deploy:sagemaker",
-          "region:us"
-        ],
-        "pipeline_tag": "image-text-to-text",
-        "lastModified": "",
-        "link": "https://huggingface.co/Qwen/Qwen3.8-27B"
-      },
-      {
-        "id": "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
-        "author": "ISTA-DASLab",
-        "likes": 528,
-        "downloads": 261617,
-        "tags": [
-          "gguf",
-          "gsq",
-          "rco",
-          "quantization",
-          "mixed-precision",
-          "ist-daslab",
-          "moe",
-          "inkling",
-          "text-generation",
-          "arxiv:2604.18556",
-          "arxiv:2605.00649",
-          "base_model:thinkingmachines/Inkling-2-Mini",
-          "base_model:quantized:thinkingmachines/Inkling-2-Mini",
-          "license:apache-2.0",
-          "endpoints_compatible",
-          "region:us",
-          "imatrix",
-          "conversational"
-        ],
-        "pipeline_tag": "text-generation",
-        "lastModified": "",
-        "link": "https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF"
-      },
-      {
-        "id": "LumineResearch/Lumine2",
-        "author": "LumineResearch",
-        "likes": 326,
-        "downloads": 1208,
-        "tags": [
-          "safetensors",
-          "qwen3_5",
-          "game-agent",
-          "generalist-agent",
-          "keyboard-and-mouse",
-          "multimodal",
-          "real-time",
-          "lumine2",
-          "image-text-to-text",
-          "conversational",
-          "en",
-          "zh",
-          "dataset:LumineResearch/Lumine2-data",
-          "arxiv:2612.02332",
-          "arxiv:2511.08892",
-          "base_model:Qwen/Qwen3.5-9B",
-          "base_model:finetune:Qwen/Qwen3.5-9B",
-          "license:apache-2.0",
-          "region:us"
-        ],
-        "pipeline_tag": "image-text-to-text",
-        "lastModified": "",
-        "link": "https://huggingface.co/LumineResearch/Lumine2"
-      },
-      {
-        "id": "SulphurAI/Sulphur-3",
-        "author": "SulphurAI",
-        "likes": 1408,
-        "downloads": 1189108,
-        "tags": [
-          "minimax-h3",
-          "base_model:MiniMaxAI/MiniMax-H3",
-          "base_model:finetune:MiniMaxAI/MiniMax-H3",
-          "license:other",
-          "region:us"
-        ],
-        "pipeline_tag": "",
-        "lastModified": "",
-        "link": "https://huggingface.co/SulphurAI/Sulphur-3"
-      },
-      {
         "id": "alesha-pro/Looped-Qwen3.8-Flash-Next",
         "author": "alesha-pro",
-        "likes": 275,
+        "likes": 302,
         "downloads": 0,
         "tags": [
           "vllm",
@@ -477,28 +352,9 @@
         "link": "https://huggingface.co/alesha-pro/Looped-Qwen3.8-Flash-Next"
       },
       {
-        "id": "facebook/sam-3d-body-dinov3",
-        "author": "facebook",
-        "likes": 2339,
-        "downloads": 25805,
-        "tags": [
-          "sam-3d-body",
-          "sam-3d",
-          "3d-human-mesh-recovery",
-          "human-pose-estimation",
-          "meta",
-          "en",
-          "license:other",
-          "region:us"
-        ],
-        "pipeline_tag": "",
-        "lastModified": "",
-        "link": "https://huggingface.co/facebook/sam-3d-body-dinov3"
-      },
-      {
         "id": "google/medgemma-2-26B-A4B-it",
         "author": "google",
-        "likes": 215,
+        "likes": 256,
         "downloads": 1,
         "tags": [
           "transformers",
@@ -534,31 +390,9 @@
         "link": "https://huggingface.co/google/medgemma-2-26B-A4B-it"
       },
       {
-        "id": "inclusionAI/Ming-Image-0.2-Design",
-        "author": "inclusionAI",
-        "likes": 382,
-        "downloads": 2443,
-        "tags": [
-          "custom",
-          "diffusers",
-          "safetensors",
-          "bailingmm_moe_v2_lite",
-          "text-to-image",
-          "image-generation",
-          "graphic-design",
-          "text-rendering",
-          "rgba",
-          "license:mit",
-          "region:us"
-        ],
-        "pipeline_tag": "text-to-image",
-        "lastModified": "",
-        "link": "https://huggingface.co/inclusionAI/Ming-Image-0.2-Design"
-      },
-      {
         "id": "openbmb/MiniCPM5-15B-A2.5B",
         "author": "openbmb",
-        "likes": 620,
+        "likes": 652,
         "downloads": 15,
         "tags": [
           "transformers",
@@ -594,177 +428,75 @@
         "link": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B"
       },
       {
-        "id": "nvidia/Nemotron-Labs-Image-30B-A3B",
-        "author": "nvidia",
-        "likes": 514,
-        "downloads": 3877,
+        "id": "mistralai/Mistral-Multimodal-Embed-1B",
+        "author": "mistralai",
+        "likes": 459,
+        "downloads": 5017,
         "tags": [
           "transformers",
           "safetensors",
-          "nemotron_h",
-          "text-generation",
-          "nvidia",
-          "nemotron",
-          "image-generation",
-          "nvidia-license",
-          "text-to-image",
+          "mistral_contrastive",
+          "video-text-retrieval",
+          "text-to-video-retrieval",
+          "image-text-retrieval",
+          "zero-shot-classification",
+          "contrastive",
+          "embeddings",
+          "multilingual",
           "custom_code",
-          "arxiv:2610.38095",
-          "arxiv:2606.15007",
-          "arxiv:2606.02800",
-          "arxiv:2503.15558",
-          "arxiv:2611.31358",
+          "sentence-transformers",
+          "feature-extraction",
+          "arxiv:2611.40240",
+          "license:apache-2.0",
+          "endpoints_compatible",
+          "region:us"
+        ],
+        "pipeline_tag": "feature-extraction",
+        "lastModified": "",
+        "link": "https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B"
+      },
+      {
+        "id": "google/medgemma-2-E4B-it",
+        "author": "google",
+        "likes": 169,
+        "downloads": 10,
+        "tags": [
+          "transformers",
+          "safetensors",
+          "gemma4",
+          "image-text-to-text",
+          "any-to-any",
+          "arxiv:2604.05081",
+          "arxiv:2405.03162",
+          "arxiv:2601.13918",
+          "arxiv:2308.16458",
+          "arxiv:2410.21591",
+          "arxiv:2605.20176",
+          "arxiv:2506.04405",
+          "arxiv:2505.11733",
+          "arxiv:2412.19260",
+          "arxiv:2203.14371",
+          "arxiv:2009.13081",
+          "arxiv:2603.09018",
+          "arxiv:1909.06146",
+          "arxiv:2511.15718",
+          "arxiv:2510.01179",
+          "arxiv:2411.15640",
+          "arxiv:1605.01397",
+          "arxiv:2404.05590",
+          "arxiv:2102.09542",
           "license:other",
           "endpoints_compatible",
           "region:us"
         ],
-        "pipeline_tag": "text-to-image",
+        "pipeline_tag": "any-to-any",
         "lastModified": "",
-        "link": "https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B"
-      },
-      {
-        "id": "sliderforthewin/Looped-Qwen3.8-27B",
-        "author": "sliderforthewin",
-        "likes": 230,
-        "downloads": 0,
-        "tags": [
-          "mlx",
-          "vllm",
-          "apple-silicon",
-          "cuda",
-          "looped-transformer",
-          "recurrent-depth",
-          "speculative-decoding",
-          "mtp",
-          "bonsai",
-          "low-bit-quantization",
-          "coding",
-          "qwen3.8",
-          "arxiv:2610.02185",
-          "base_model:Qwen/Qwen3.8-27B",
-          "base_model:finetune:Qwen/Qwen3.8-27B",
-          "license:mit",
-          "region:us"
-        ],
-        "pipeline_tag": "",
-        "lastModified": "",
-        "link": "https://huggingface.co/sliderforthewin/Looped-Qwen3.8-27B"
-      },
-      {
-        "id": "caveman-so/caveling-2-mini",
-        "author": "caveman-so",
-        "likes": 215,
-        "downloads": 1409,
-        "tags": [
-          "transformers",
-          "safetensors",
-          "inkling2_loop",
-          "image-text-to-text",
-          "caveman",
-          "inkling-2-mini",
-          "reasoning-efficiency",
-          "moe",
-          "nvfp4",
-          "multimodal",
-          "conversational",
-          "custom_code",
-          "en",
-          "arxiv:2610.02185",
-          "base_model:thinkingmachines/Inkling-2-Mini",
-          "base_model:finetune:thinkingmachines/Inkling-2-Mini",
-          "license:apache-2.0",
-          "endpoints_compatible",
-          "8-bit",
-          "modelopt",
-          "region:us"
-        ],
-        "pipeline_tag": "image-text-to-text",
-        "lastModified": "",
-        "link": "https://huggingface.co/caveman-so/caveling-2-mini"
-      },
-      {
-        "id": "Ashmotv/H3-Style-Transfer-LoRA",
-        "author": "Ashmotv",
-        "likes": 245,
-        "downloads": 12919,
-        "tags": [
-          "minimax-h3",
-          "image-to-video",
-          "video-to-video",
-          "lora",
-          "diffusers",
-          "ref2va",
-          "style-transfer",
-          "comfyui",
-          "base_model:MiniMaxAI/MiniMax-H3",
-          "base_model:adapter:MiniMaxAI/MiniMax-H3",
-          "license:other",
-          "region:us"
-        ],
-        "pipeline_tag": "image-to-video",
-        "lastModified": "",
-        "link": "https://huggingface.co/Ashmotv/H3-Style-Transfer-LoRA"
-      },
-      {
-        "id": "harness-hub/Inkling-2-Mini-pi-adapted",
-        "author": "harness-hub",
-        "likes": 211,
-        "downloads": 814,
-        "tags": [
-          "peft",
-          "safetensors",
-          "trl",
-          "grpo",
-          "async-grpo",
-          "lora",
-          "agents",
-          "harbor",
-          "pi",
-          "harness-adapter",
-          "image-text-to-text",
-          "dataset:harness-hub/UltraTerminal",
-          "base_model:thinkingmachines/Inkling-2-Mini",
-          "base_model:adapter:thinkingmachines/Inkling-2-Mini",
-          "license:apache-2.0",
-          "region:us"
-        ],
-        "pipeline_tag": "image-text-to-text",
-        "lastModified": "",
-        "link": "https://huggingface.co/harness-hub/Inkling-2-Mini-pi-adapted"
-      },
-      {
-        "id": "pyannote/speaker-diarization-community-1",
-        "author": "pyannote",
-        "likes": 5130,
-        "downloads": 4790745,
-        "tags": [
-          "pyannote-audio",
-          "pyannote",
-          "pyannote-audio-pipeline",
-          "audio",
-          "voice",
-          "speech",
-          "speaker",
-          "speaker-diarization",
-          "speaker-change-detection",
-          "voice-activity-detection",
-          "overlapped-speech-detection",
-          "automatic-speech-recognition",
-          "arxiv:2104.03603",
-          "arxiv:2111.14448",
-          "arxiv:2012.01477",
-          "arxiv:2110.07058",
-          "license:cc-by-4.0",
-          "region:us"
-        ],
-        "pipeline_tag": "automatic-speech-recognition",
-        "lastModified": "",
-        "link": "https://huggingface.co/pyannote/speaker-diarization-community-1"
+        "link": "https://huggingface.co/google/medgemma-2-E4B-it"
       },
       {
         "id": "unsloth/Inkling-2-Mini-GGUF",
         "author": "unsloth",
-        "likes": 1825,
+        "likes": 1871,
         "downloads": 5151924,
         "tags": [
           "gguf",
@@ -784,24 +516,316 @@
         "link": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF"
       },
       {
-        "id": "RecursiveSI/flint-v1.1",
-        "author": "RecursiveSI",
-        "likes": 163,
-        "downloads": 693,
+        "id": "Qwen/Qwen3.8-27B",
+        "author": "Qwen",
+        "likes": 20989,
+        "downloads": 4634656,
         "tags": [
           "transformers",
           "safetensors",
-          "flint",
-          "text-generation",
+          "qwen3_5",
+          "image-text-to-text",
           "conversational",
           "license:apache-2.0",
           "eval-results",
           "endpoints_compatible",
+          "deploy:azure",
+          "deploy:sagemaker",
+          "region:us"
+        ],
+        "pipeline_tag": "image-text-to-text",
+        "lastModified": "",
+        "link": "https://huggingface.co/Qwen/Qwen3.8-27B"
+      },
+      {
+        "id": "orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
+        "author": "orcarouter",
+        "likes": 247,
+        "downloads": 0,
+        "tags": [
+          "gguf",
+          "llama.cpp",
+          "local",
+          "qwen",
+          "qwen4",
+          "moe",
+          "reasoning",
+          "coding",
+          "agentic",
+          "abliterated",
+          "uncensored",
+          "text-generation",
+          "en",
+          "zh",
+          "base_model:Qwen/Qwen4-35B-A3B",
+          "base_model:quantized:Qwen/Qwen4-35B-A3B",
+          "license:apache-2.0",
+          "endpoints_compatible",
+          "region:us",
+          "imatrix",
+          "conversational"
+        ],
+        "pipeline_tag": "text-generation",
+        "lastModified": "",
+        "link": "https://huggingface.co/orcarouter/Qwen4-35B-A3B-abliterated-GGUF"
+      },
+      {
+        "id": "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
+        "author": "ISTA-DASLab",
+        "likes": 564,
+        "downloads": 261617,
+        "tags": [
+          "gguf",
+          "gsq",
+          "rco",
+          "quantization",
+          "mixed-precision",
+          "ist-daslab",
+          "moe",
+          "inkling",
+          "text-generation",
+          "arxiv:2604.18556",
+          "arxiv:2605.00649",
+          "base_model:thinkingmachines/Inkling-2-Mini",
+          "base_model:quantized:thinkingmachines/Inkling-2-Mini",
+          "license:apache-2.0",
+          "endpoints_compatible",
+          "region:us",
+          "imatrix",
+          "conversational"
+        ],
+        "pipeline_tag": "text-generation",
+        "lastModified": "",
+        "link": "https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF"
+      },
+      {
+        "id": "LumineResearch/Lumine2",
+        "author": "LumineResearch",
+        "likes": 363,
+        "downloads": 1208,
+        "tags": [
+          "safetensors",
+          "qwen3_5",
+          "game-agent",
+          "generalist-agent",
+          "keyboard-and-mouse",
+          "multimodal",
+          "real-time",
+          "lumine2",
+          "image-text-to-text",
+          "conversational",
+          "en",
+          "zh",
+          "dataset:LumineResearch/Lumine2-data",
+          "arxiv:2612.02332",
+          "arxiv:2511.08892",
+          "base_model:Qwen/Qwen3.5-9B",
+          "base_model:finetune:Qwen/Qwen3.5-9B",
+          "license:apache-2.0",
+          "region:us"
+        ],
+        "pipeline_tag": "image-text-to-text",
+        "lastModified": "",
+        "link": "https://huggingface.co/LumineResearch/Lumine2"
+      },
+      {
+        "id": "SulphurAI/Sulphur-3",
+        "author": "SulphurAI",
+        "likes": 1441,
+        "downloads": 1189108,
+        "tags": [
+          "minimax-h3",
+          "base_model:MiniMaxAI/MiniMax-H3",
+          "base_model:finetune:MiniMaxAI/MiniMax-H3",
+          "license:other",
+          "region:us"
+        ],
+        "pipeline_tag": "",
+        "lastModified": "",
+        "link": "https://huggingface.co/SulphurAI/Sulphur-3"
+      },
+      {
+        "id": "higurashi-ai/Haru-4B",
+        "author": "higurashi-ai",
+        "likes": 1240,
+        "downloads": 14534,
+        "tags": [
+          "safetensors",
+          "haru",
+          "speech",
+          "full-duplex",
+          "speech-to-speech",
+          "audio-to-audio",
+          "en",
+          "es",
+          "pt",
+          "de",
+          "fr",
+          "zh",
+          "ja",
+          "ru",
+          "ko",
+          "license:apache-2.0",
+          "region:us"
+        ],
+        "pipeline_tag": "audio-to-audio",
+        "lastModified": "",
+        "link": "https://huggingface.co/higurashi-ai/Haru-4B"
+      },
+      {
+        "id": "facebook/sam-3d-body-dinov3",
+        "author": "facebook",
+        "likes": 2373,
+        "downloads": 25805,
+        "tags": [
+          "sam-3d-body",
+          "sam-3d",
+          "3d-human-mesh-recovery",
+          "human-pose-estimation",
+          "meta",
+          "en",
+          "license:other",
+          "region:us"
+        ],
+        "pipeline_tag": "",
+        "lastModified": "",
+        "link": "https://huggingface.co/facebook/sam-3d-body-dinov3"
+      },
+      {
+        "id": "inclusionAI/Ming-Image-0.2-Design",
+        "author": "inclusionAI",
+        "likes": 410,
+        "downloads": 2443,
+        "tags": [
+          "custom",
+          "diffusers",
+          "safetensors",
+          "bailingmm_moe_v2_lite",
+          "text-to-image",
+          "image-generation",
+          "graphic-design",
+          "text-rendering",
+          "rgba",
+          "license:mit",
+          "region:us"
+        ],
+        "pipeline_tag": "text-to-image",
+        "lastModified": "",
+        "link": "https://huggingface.co/inclusionAI/Ming-Image-0.2-Design"
+      },
+      {
+        "id": "OpenUncensored/Qwen4-35B-A3B-Uncensored",
+        "author": "OpenUncensored",
+        "likes": 186,
+        "downloads": 0,
+        "tags": [
+          "transformers",
+          "safetensors",
+          "qwen4_moe",
+          "image-text-to-text",
+          "uncensored",
+          "abliterated",
+          "qwen4",
+          "moe",
+          "vision-language",
+          "en",
+          "base_model:Qwen/Qwen4-35B-A3B",
+          "base_model:finetune:Qwen/Qwen4-35B-A3B",
+          "license:apache-2.0",
+          "endpoints_compatible",
+          "region:us"
+        ],
+        "pipeline_tag": "image-text-to-text",
+        "lastModified": "",
+        "link": "https://huggingface.co/OpenUncensored/Qwen4-35B-A3B-Uncensored"
+      },
+      {
+        "id": "OpenUncensored/Ergo-Uncensored",
+        "author": "OpenUncensored",
+        "likes": 302,
+        "downloads": 1637,
+        "tags": [
+          "transformers",
+          "safetensors",
+          "ergo",
+          "text-generation",
+          "uncensored",
+          "abliterated",
+          "moe",
+          "mxfp4",
+          "coding",
+          "conversational",
+          "en",
+          "base_model:Amazon-FMR/Ergo",
+          "base_model:finetune:Amazon-FMR/Ergo",
+          "license:other",
+          "endpoints_compatible",
+          "8-bit",
           "region:us"
         ],
         "pipeline_tag": "text-generation",
         "lastModified": "",
-        "link": "https://huggingface.co/RecursiveSI/flint-v1.1"
+        "link": "https://huggingface.co/OpenUncensored/Ergo-Uncensored"
+      },
+      {
+        "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+        "author": "AtomicChat",
+        "likes": 169,
+        "downloads": 0,
+        "tags": [
+          "gguf",
+          "llama.cpp",
+          "qwen4",
+          "uncensored",
+          "abliteration",
+          "imatrix",
+          "atomic-chat",
+          "image-text-to-text",
+          "base_model:Qwen/Qwen4-35B-A3B",
+          "base_model:quantized:Qwen/Qwen4-35B-A3B",
+          "license:apache-2.0",
+          "endpoints_compatible",
+          "region:us",
+          "conversational"
+        ],
+        "pipeline_tag": "image-text-to-text",
+        "lastModified": "",
+        "link": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF"
+      },
+      {
+        "id": "PaddlePaddle/PaddleOCR-VL-1.8",
+        "author": "PaddlePaddle",
+        "likes": 412,
+        "downloads": 51,
+        "tags": [
+          "PaddleOCR",
+          "safetensors",
+          "paddleocr_vl",
+          "ERNIE4.5",
+          "PaddlePaddle",
+          "image-to-text",
+          "ocr",
+          "document-parse",
+          "layout",
+          "table",
+          "formula",
+          "chart",
+          "seal",
+          "spotting",
+          "image-text-to-text",
+          "conversational",
+          "custom_code",
+          "en",
+          "zh",
+          "multilingual",
+          "arxiv:2612.04209",
+          "license:apache-2.0",
+          "eval-results",
+          "region:us"
+        ],
+        "pipeline_tag": "image-text-to-text",
+        "lastModified": "",
+        "link": "https://huggingface.co/PaddlePaddle/PaddleOCR-VL-1.8"
       }
     ]
   },
@@ -811,7 +835,7 @@
       {
         "id": "Vyber07/cyber-security",
         "author": "Vyber07",
-        "likes": 2498,
+        "likes": 2520,
         "downloads": 139248,
         "tags": [
           "task_categories:text-generation",
@@ -848,7 +872,7 @@
       {
         "id": "nvidia/simready-assets",
         "author": "nvidia",
-        "likes": 1887,
+        "likes": 1924,
         "downloads": 1489061,
         "tags": [
           "license:cc-by-4.0",
@@ -861,7 +885,7 @@
       {
         "id": "google/physical-engineerings-last-exam",
         "author": "google",
-        "likes": 400,
+        "likes": 432,
         "downloads": 728657,
         "tags": [
           "benchmark:official",
@@ -897,7 +921,7 @@
       {
         "id": "harness-hub/UltraTerminal",
         "author": "harness-hub",
-        "likes": 145,
+        "likes": 175,
         "downloads": 5726,
         "tags": [
           "language:en",
@@ -930,7 +954,7 @@
       {
         "id": "liumindmind/Fable-Kawaii-3D-ThreeJS",
         "author": "liumindmind",
-        "likes": 115,
+        "likes": 151,
         "downloads": 26607,
         "tags": [
           "task_categories:text-generation",
@@ -966,7 +990,7 @@
       {
         "id": "LumineResearch/Lumine2-data",
         "author": "LumineResearch",
-        "likes": 123,
+        "likes": 151,
         "downloads": 7829,
         "tags": [
           "language:zh",
@@ -991,7 +1015,7 @@
       {
         "id": "Angais/pixel-art-atlas-1.4m",
         "author": "Angais",
-        "likes": 770,
+        "likes": 807,
         "downloads": 88985,
         "tags": [
           "task_categories:text-to-image",
@@ -1017,7 +1041,7 @@
       {
         "id": "poseljacob/tweet-human-vs-ai-v5",
         "author": "poseljacob",
-        "likes": 108,
+        "likes": 138,
         "downloads": 2676,
         "tags": [
           "task_categories:text-classification",
@@ -1032,7 +1056,7 @@
       {
         "id": "bones-studio/seed",
         "author": "bones-studio",
-        "likes": 565,
+        "likes": 597,
         "downloads": 19884,
         "tags": [
           "task_categories:robotics",
@@ -1063,44 +1087,9 @@
         "link": "https://huggingface.co/datasets/bones-studio/seed"
       },
       {
-        "id": "ArnieRamesh/CounterStrike-Dataset",
-        "author": "ArnieRamesh",
-        "likes": 101,
-        "downloads": 11254,
-        "tags": [
-          "task_categories:reinforcement-learning",
-          "task_categories:image-segmentation",
-          "task_categories:depth-estimation",
-          "task_categories:object-detection",
-          "license:cc-by-nc-4.0",
-          "size_categories:100K<n<1M",
-          "modality:video",
-          "modality:audio",
-          "modality:tabular",
-          "modality:3d",
-          "library:webdataset",
-          "arxiv:2612.01376",
-          "region:us",
-          "video",
-          "audio",
-          "tabular",
-          "3d",
-          "world-models",
-          "counter-strike-2",
-          "cs2",
-          "multi-agent",
-          "gameplay",
-          "webdataset",
-          "video-action",
-          "arxiv:2612.01376"
-        ],
-        "lastModified": "2026-12-03T09:04:53.000Z",
-        "link": "https://huggingface.co/datasets/ArnieRamesh/CounterStrike-Dataset"
-      },
-      {
         "id": "nvidia/USDCraft-Daily-10K",
         "author": "nvidia",
-        "likes": 61,
+        "likes": 85,
         "downloads": 217,
         "tags": [
           "task_categories:robotics",
@@ -1133,9 +1122,44 @@
         "link": "https://huggingface.co/datasets/nvidia/USDCraft-Daily-10K"
       },
       {
+        "id": "ArnieRamesh/CounterStrike-Dataset",
+        "author": "ArnieRamesh",
+        "likes": 135,
+        "downloads": 11254,
+        "tags": [
+          "task_categories:reinforcement-learning",
+          "task_categories:image-segmentation",
+          "task_categories:depth-estimation",
+          "task_categories:object-detection",
+          "license:cc-by-nc-4.0",
+          "size_categories:100K<n<1M",
+          "modality:video",
+          "modality:audio",
+          "modality:tabular",
+          "modality:3d",
+          "library:webdataset",
+          "arxiv:2612.01376",
+          "region:us",
+          "video",
+          "audio",
+          "tabular",
+          "3d",
+          "world-models",
+          "counter-strike-2",
+          "cs2",
+          "multi-agent",
+          "gameplay",
+          "webdataset",
+          "video-action",
+          "arxiv:2612.01376"
+        ],
+        "lastModified": "2026-12-03T09:04:53.000Z",
+        "link": "https://huggingface.co/datasets/ArnieRamesh/CounterStrike-Dataset"
+      },
+      {
         "id": "Vinyeh/AutoOntologyBench",
         "author": "Vinyeh",
-        "likes": 103,
+        "likes": 139,
         "downloads": 1658,
         "tags": [
           "task_categories:text-generation",
@@ -1160,7 +1184,7 @@
       {
         "id": "ccore/ThreeJS-3D-Scenes-v2",
         "author": "ccore",
-        "likes": 145,
+        "likes": 188,
         "downloads": 7562,
         "tags": [
           "task_categories:text-generation",
@@ -1190,9 +1214,38 @@
         "link": "https://huggingface.co/datasets/ccore/ThreeJS-3D-Scenes-v2"
       },
       {
+        "id": "RPGForgeAI/librivox-character-voices",
+        "author": "RPGForgeAI",
+        "likes": 69,
+        "downloads": 100,
+        "tags": [
+          "task_categories:text-to-speech",
+          "language:en",
+          "license:cc0-1.0",
+          "license:cc-by-4.0",
+          "size_categories:1K<n<10K",
+          "format:audiofolder",
+          "modality:audio",
+          "modality:text",
+          "library:datasets",
+          "library:mlcroissant",
+          "region:us",
+          "voice-cloning",
+          "tts",
+          "librivox",
+          "libritts",
+          "vctk",
+          "characters",
+          "roleplay",
+          "audio"
+        ],
+        "lastModified": "2026-12-03T19:19:47.000Z",
+        "link": "https://huggingface.co/datasets/RPGForgeAI/librivox-character-voices"
+      },
+      {
         "id": "MoreThought/Fable-5.1-Max-Reasoning-Filtered-10000x",
         "author": "MoreThought",
-        "likes": 531,
+        "likes": 557,
         "downloads": 4395,
         "tags": [
           "task_categories:text-generation",
@@ -1239,7 +1292,7 @@
       {
         "id": "LiquidAI/audio-fc",
         "author": "LiquidAI",
-        "likes": 80,
+        "likes": 104,
         "downloads": 435,
         "tags": [
           "benchmark:official",
@@ -1263,38 +1316,9 @@
         "link": "https://huggingface.co/datasets/LiquidAI/audio-fc"
       },
       {
-        "id": "RPGForgeAI/librivox-character-voices",
-        "author": "RPGForgeAI",
-        "likes": 44,
-        "downloads": 100,
-        "tags": [
-          "task_categories:text-to-speech",
-          "language:en",
-          "license:cc0-1.0",
-          "license:cc-by-4.0",
-          "size_categories:1K<n<10K",
-          "format:audiofolder",
-          "modality:audio",
-          "modality:text",
-          "library:datasets",
-          "library:mlcroissant",
-          "region:us",
-          "voice-cloning",
-          "tts",
-          "librivox",
-          "libritts",
-          "vctk",
-          "characters",
-          "roleplay",
-          "audio"
-        ],
-        "lastModified": "2026-12-03T19:19:47.000Z",
-        "link": "https://huggingface.co/datasets/RPGForgeAI/librivox-character-voices"
-      },
-      {
         "id": "Lego-X/UXInteract",
         "author": "Lego-X",
-        "likes": 132,
+        "likes": 176,
         "downloads": 6892,
         "tags": [
           "language:en",
@@ -1314,7 +1338,7 @@
       {
         "id": "Inception3D/HABI-12K",
         "author": "Inception3D",
-        "likes": 72,
+        "likes": 102,
         "downloads": 34604,
         "tags": [
           "license:cc-by-nc-4.0",
@@ -1338,7 +1362,7 @@
       {
         "id": "facedev0/cs2-chat-toxicity-5m",
         "author": "facedev0",
-        "likes": 85,
+        "likes": 120,
         "downloads": 459,
         "tags": [
           "task_categories:text-classification",
@@ -1369,7 +1393,7 @@
       {
         "id": "nvidia/PhysicalAI-Autonomous-Vehicles",
         "author": "nvidia",
-        "likes": 1202,
+        "likes": 1229,
         "downloads": 283981,
         "tags": [
           "license:other",
