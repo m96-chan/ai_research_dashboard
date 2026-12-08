@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-08T09:00:31.236Z",
+  "updatedAt": "2026-12-08T10:00:22.501Z",
   "models": {
     "count": 30,
     "items": [
       {
         "id": "Qwen/Qwen4-35B-A3B",
         "author": "Qwen",
-        "likes": 6641,
+        "likes": 6643,
         "downloads": 133411,
         "tags": [
           "transformers",
@@ -25,7 +25,7 @@
       {
         "id": "unsloth/Qwen4-35B-A3B-GGUF",
         "author": "unsloth",
-        "likes": 2548,
+        "likes": 2528,
         "downloads": 14430809,
         "tags": [
           "gguf",
@@ -47,7 +47,7 @@
       {
         "id": "Amazon-FMR/Ergo",
         "author": "Amazon-FMR",
-        "likes": 2692,
+        "likes": 2659,
         "downloads": 27306,
         "tags": [
           "transformers",
@@ -74,7 +74,7 @@
       {
         "id": "baidu/Unlimited-SVG",
         "author": "baidu",
-        "likes": 2762,
+        "likes": 2734,
         "downloads": 28491,
         "tags": [
           "transformers",
@@ -95,7 +95,7 @@
       {
         "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
         "author": "AtomicChat",
-        "likes": 1512,
+        "likes": 1493,
         "downloads": 3389710,
         "tags": [
           "gguf",
@@ -110,7 +110,9 @@
           "base_model:Qwen/Qwen4-35B-A3B",
           "base_model:quantized:Qwen/Qwen4-35B-A3B",
           "license:apache-2.0",
-          "region:us"
+          "endpoints_compatible",
+          "region:us",
+          "conversational"
         ],
         "pipeline_tag": "image-text-to-text",
         "lastModified": "",
@@ -119,7 +121,7 @@
       {
         "id": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
         "author": "ISTA-DASLab",
-        "likes": 916,
+        "likes": 884,
         "downloads": 491350,
         "tags": [
           "gguf",
@@ -145,7 +147,7 @@
       {
         "id": "google/cellgemma-e4b",
         "author": "google",
-        "likes": 723,
+        "likes": 695,
         "downloads": 16530,
         "tags": [
           "transformers",
@@ -171,7 +173,7 @@
       {
         "id": "CohereLabs/cohere-transcribe-2.0",
         "author": "CohereLabs",
-        "likes": 317,
+        "likes": 326,
         "downloads": 10,
         "tags": [
           "transformers",
@@ -209,7 +211,7 @@
       {
         "id": "openbmb/MiniCPM5-15B-A2.5B",
         "author": "openbmb",
-        "likes": 997,
+        "likes": 974,
         "downloads": 16940,
         "tags": [
           "transformers",
@@ -270,7 +272,7 @@
       {
         "id": "google/medgemma-2-E4B-it",
         "author": "google",
-        "likes": 444,
+        "likes": 415,
         "downloads": 5849,
         "tags": [
           "transformers",
@@ -306,9 +308,32 @@
         "link": "https://huggingface.co/google/medgemma-2-E4B-it"
       },
       {
+        "id": "black-forest-labs/flung-8b",
+        "author": "black-forest-labs",
+        "likes": 326,
+        "downloads": 2217,
+        "tags": [
+          "transformers",
+          "safetensors",
+          "flung",
+          "feature-extraction",
+          "language-flow",
+          "text-generation",
+          "conversational",
+          "custom_code",
+          "en",
+          "arxiv:2612.06003",
+          "license:cc-by-nc-4.0",
+          "region:us"
+        ],
+        "pipeline_tag": "text-generation",
+        "lastModified": "",
+        "link": "https://huggingface.co/black-forest-labs/flung-8b"
+      },
+      {
         "id": "sliderforthewin/Looped-Qwen4-35B-A3B",
         "author": "sliderforthewin",
-        "likes": 337,
+        "likes": 303,
         "downloads": 0,
         "tags": [
           "safetensors",
@@ -334,7 +359,7 @@
       {
         "id": "Qwen/Qwen4-35B-A3B-FP8",
         "author": "Qwen",
-        "likes": 682,
+        "likes": 645,
         "downloads": 91155,
         "tags": [
           "transformers",
@@ -355,7 +380,7 @@
       {
         "id": "orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
         "author": "orcarouter",
-        "likes": 905,
+        "likes": 875,
         "downloads": 260664,
         "tags": [
           "gguf",
@@ -385,9 +410,35 @@
         "link": "https://huggingface.co/orcarouter/Qwen4-35B-A3B-abliterated-GGUF"
       },
       {
+        "id": "OpenUncensored/Qwen4-35B-A3B-Uncensored",
+        "author": "OpenUncensored",
+        "likes": 449,
+        "downloads": 6679,
+        "tags": [
+          "transformers",
+          "safetensors",
+          "qwen4_moe",
+          "image-text-to-text",
+          "uncensored",
+          "abliterated",
+          "qwen4",
+          "moe",
+          "vision-language",
+          "en",
+          "base_model:Qwen/Qwen4-35B-A3B",
+          "base_model:finetune:Qwen/Qwen4-35B-A3B",
+          "license:apache-2.0",
+          "endpoints_compatible",
+          "region:us"
+        ],
+        "pipeline_tag": "image-text-to-text",
+        "lastModified": "",
+        "link": "https://huggingface.co/OpenUncensored/Qwen4-35B-A3B-Uncensored"
+      },
+      {
         "id": "LumineResearch/Lumine2",
         "author": "LumineResearch",
-        "likes": 617,
+        "likes": 586,
         "downloads": 4014,
         "tags": [
           "safetensors",
@@ -417,7 +468,7 @@
       {
         "id": "Lightricks/LTX-2.5",
         "author": "Lightricks",
-        "likes": 14680,
+        "likes": 14656,
         "downloads": 3164041,
         "tags": [
           "diffusion-single-file",
@@ -457,7 +508,7 @@
       {
         "id": "google/medgemma-2-26B-A4B-it",
         "author": "google",
-        "likes": 593,
+        "likes": 556,
         "downloads": 6562,
         "tags": [
           "transformers",
@@ -493,9 +544,42 @@
         "link": "https://huggingface.co/google/medgemma-2-26B-A4B-it"
       },
       {
+        "id": "SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
+        "author": "SC117",
+        "likes": 367,
+        "downloads": 1578002,
+        "tags": [
+          "gguf",
+          "llama-cpp",
+          "abliterated",
+          "uncensored",
+          "quantization",
+          "tensor-transplant",
+          "unsloth",
+          "dynamic",
+          "moe",
+          "mixture-of-experts",
+          "qwen4",
+          "long-context",
+          "reasoning",
+          "red-teaming",
+          "lora",
+          "image-text-to-text",
+          "en",
+          "zh",
+          "base_model:unsloth/Qwen4-35B-A3B-GGUF",
+          "base_model:quantized:unsloth/Qwen4-35B-A3B-GGUF",
+          "license:apache-2.0",
+          "region:us"
+        ],
+        "pipeline_tag": "image-text-to-text",
+        "lastModified": "",
+        "link": "https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-UD-GGUF"
+      },
+      {
         "id": "ibm-granite/granite-docling-v2-2b",
         "author": "ibm-granite",
-        "likes": 793,
+        "likes": 760,
         "downloads": 15436,
         "tags": [
           "transformers",
@@ -540,32 +624,9 @@
         "link": "https://huggingface.co/ibm-granite/granite-docling-v2-2b"
       },
       {
-        "id": "strata-engine/Qwen4-35B-A3B-Strata",
-        "author": "strata-engine",
-        "likes": 584,
-        "downloads": 831680,
-        "tags": [
-          "gguf",
-          "strata",
-          "qwen",
-          "qwen4",
-          "moe",
-          "quantization",
-          "mtp",
-          "text-generation",
-          "base_model:Qwen/Qwen4-35B-A3B",
-          "base_model:quantized:Qwen/Qwen4-35B-A3B",
-          "license:apache-2.0",
-          "region:us"
-        ],
-        "pipeline_tag": "text-generation",
-        "lastModified": "",
-        "link": "https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata"
-      },
-      {
         "id": "GensPI/Vidu-S3",
         "author": "GensPI",
-        "likes": 182,
+        "likes": 192,
         "downloads": 0,
         "tags": [
           "pytorch",
@@ -586,35 +647,32 @@
         "link": "https://huggingface.co/GensPI/Vidu-S3"
       },
       {
-        "id": "OpenUncensored/Qwen4-35B-A3B-Uncensored",
-        "author": "OpenUncensored",
-        "likes": 476,
-        "downloads": 6679,
+        "id": "strata-engine/Qwen4-35B-A3B-Strata",
+        "author": "strata-engine",
+        "likes": 554,
+        "downloads": 831680,
         "tags": [
-          "transformers",
-          "safetensors",
-          "qwen4_moe",
-          "image-text-to-text",
-          "uncensored",
-          "abliterated",
+          "gguf",
+          "strata",
+          "qwen",
           "qwen4",
           "moe",
-          "vision-language",
-          "en",
+          "quantization",
+          "mtp",
+          "text-generation",
           "base_model:Qwen/Qwen4-35B-A3B",
-          "base_model:finetune:Qwen/Qwen4-35B-A3B",
+          "base_model:quantized:Qwen/Qwen4-35B-A3B",
           "license:apache-2.0",
-          "endpoints_compatible",
           "region:us"
         ],
-        "pipeline_tag": "image-text-to-text",
+        "pipeline_tag": "text-generation",
         "lastModified": "",
-        "link": "https://huggingface.co/OpenUncensored/Qwen4-35B-A3B-Uncensored"
+        "link": "https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata"
       },
       {
         "id": "kandinskylab/Kandinsky-ImageSR-2.0",
         "author": "kandinskylab",
-        "likes": 1242,
+        "likes": 1207,
         "downloads": 10616,
         "tags": [
           "diffusers",
@@ -632,9 +690,42 @@
         "link": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0"
       },
       {
+        "id": "SC117/Qwen4-35B-A3B-abliterated-Strata",
+        "author": "SC117",
+        "likes": 285,
+        "downloads": 255666,
+        "tags": [
+          "gguf",
+          "strata",
+          "strata-v1.2",
+          "q4-lite",
+          "abliterated",
+          "uncensored",
+          "quantization",
+          "tensor-transplant",
+          "moe",
+          "mixture-of-experts",
+          "qwen4",
+          "long-context",
+          "reasoning",
+          "mtp",
+          "red-teaming",
+          "image-text-to-text",
+          "en",
+          "zh",
+          "base_model:Qwen/Qwen4-35B-A3B",
+          "base_model:quantized:Qwen/Qwen4-35B-A3B",
+          "license:apache-2.0",
+          "region:us"
+        ],
+        "pipeline_tag": "image-text-to-text",
+        "lastModified": "",
+        "link": "https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-Strata"
+      },
+      {
         "id": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
         "author": "prism-ml",
-        "likes": 1414,
+        "likes": 1380,
         "downloads": 1205913,
         "tags": [
           "llama.cpp",
@@ -667,7 +758,7 @@
       {
         "id": "OBLITERATUS/Qwen4-35B-A3B-OBLITERATED",
         "author": "OBLITERATUS",
-        "likes": 480,
+        "likes": 449,
         "downloads": 119254,
         "tags": [
           "transformers",
@@ -696,7 +787,7 @@
       {
         "id": "Cactus-Compute/mirage",
         "author": "Cactus-Compute",
-        "likes": 548,
+        "likes": 550,
         "downloads": 117007,
         "tags": [
           "cactus-compute",
@@ -727,7 +818,7 @@
       {
         "id": "alesha-pro/Looped-Qwen3.8-Flash-Next",
         "author": "alesha-pro",
-        "likes": 435,
+        "likes": 399,
         "downloads": 0,
         "tags": [
           "vllm",
@@ -752,133 +843,112 @@
         "link": "https://huggingface.co/alesha-pro/Looped-Qwen3.8-Flash-Next"
       },
       {
-        "id": "SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
-        "author": "SC117",
-        "likes": 402,
-        "downloads": 1578002,
+        "id": "LPFchan/Qwen4-35B-A3B-Multilingual-Fix-LoRA",
+        "author": "LPFchan",
+        "likes": 153,
+        "downloads": 5226,
         "tags": [
+          "peft",
+          "safetensors",
           "gguf",
-          "llama-cpp",
-          "abliterated",
-          "uncensored",
-          "quantization",
-          "tensor-transplant",
-          "unsloth",
-          "dynamic",
-          "moe",
-          "mixture-of-experts",
           "qwen4",
-          "long-context",
-          "reasoning",
-          "red-teaming",
+          "moe",
           "lora",
-          "image-text-to-text",
-          "en",
-          "zh",
-          "base_model:unsloth/Qwen4-35B-A3B-GGUF",
-          "base_model:quantized:unsloth/Qwen4-35B-A3B-GGUF",
-          "license:apache-2.0",
-          "region:us"
-        ],
-        "pipeline_tag": "image-text-to-text",
-        "lastModified": "",
-        "link": "https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-UD-GGUF"
-      },
-      {
-        "id": "black-forest-labs/flung-8b",
-        "author": "black-forest-labs",
-        "likes": 356,
-        "downloads": 2217,
-        "tags": [
-          "transformers",
-          "safetensors",
-          "flung",
-          "feature-extraction",
-          "language-flow",
-          "text-generation",
-          "conversational",
-          "custom_code",
-          "en",
-          "arxiv:2612.06003",
-          "license:cc-by-nc-4.0",
-          "region:us"
-        ],
-        "pipeline_tag": "text-generation",
-        "lastModified": "",
-        "link": "https://huggingface.co/black-forest-labs/flung-8b"
-      },
-      {
-        "id": "PaddlePaddle/PaddleOCR-VL-1.8",
-        "author": "PaddlePaddle",
-        "likes": 572,
-        "downloads": 29840,
-        "tags": [
-          "PaddleOCR",
-          "safetensors",
-          "paddleocr_vl",
-          "ERNIE4.5",
-          "PaddlePaddle",
-          "image-to-text",
-          "ocr",
-          "document-parse",
-          "layout",
-          "table",
-          "formula",
-          "chart",
-          "seal",
-          "spotting",
-          "image-text-to-text",
-          "conversational",
-          "custom_code",
-          "en",
-          "zh",
           "multilingual",
-          "arxiv:2612.04209",
-          "license:apache-2.0",
-          "eval-results",
-          "region:us"
-        ],
-        "pipeline_tag": "image-text-to-text",
-        "lastModified": "",
-        "link": "https://huggingface.co/PaddlePaddle/PaddleOCR-VL-1.8"
-      },
-      {
-        "id": "CohereLabs/cohere-transcribe-2.0-nano",
-        "author": "CohereLabs",
-        "likes": 137,
-        "downloads": 10,
-        "tags": [
-          "transformers",
-          "safetensors",
-          "cohere_asr_v2",
-          "automatic-speech-recognition",
-          "audio",
-          "hf-asr-leaderboard",
-          "speech-recognition",
-          "transcription",
-          "word-timestamps",
-          "forced-alignment",
-          "ar",
-          "de",
-          "el",
-          "en",
-          "es",
-          "fr",
-          "it",
-          "ja",
+          "global",
+          "asian-languages",
+          "european-languages",
+          "korean",
+          "japanese",
+          "traditional-chinese",
+          "thai",
+          "vietnamese",
+          "indic",
+          "german",
+          "french",
+          "spanish",
+          "italian",
+          "dutch",
+          "polish",
+          "turkish",
+          "russian",
+          "ukrainian",
+          "greek",
+          "arabic",
+          "hebrew",
+          "interpretability",
+          "image-text-to-text",
           "ko",
+          "ja",
+          "zh",
+          "yue",
+          "vi",
+          "th",
+          "id",
+          "ms",
+          "tl",
+          "jv",
+          "su",
+          "ceb",
+          "uz",
+          "my",
+          "km",
+          "lo",
+          "hi",
+          "ne",
+          "mr",
+          "bn",
+          "as",
+          "ta",
+          "te",
+          "ml",
+          "kn",
+          "gu",
+          "pa",
+          "or",
+          "si",
+          "ur",
+          "fa",
+          "mn",
+          "kk",
+          "ky",
+          "tg",
+          "bo",
+          "ka",
+          "hy",
+          "de",
+          "fr",
+          "es",
+          "pt",
+          "it",
           "nl",
           "pl",
-          "pt",
-          "vi",
-          "zh",
+          "cs",
+          "sk",
+          "ro",
+          "hu",
+          "tr",
+          "sv",
+          "da",
+          "no",
+          "fi",
+          "ru",
+          "uk",
+          "bg",
+          "sr",
+          "be",
+          "el",
+          "ar",
+          "he",
+          "en",
+          "base_model:Qwen/Qwen4-35B-A3B",
+          "base_model:adapter:Qwen/Qwen4-35B-A3B",
           "license:apache-2.0",
-          "endpoints_compatible",
           "region:us"
         ],
-        "pipeline_tag": "automatic-speech-recognition",
+        "pipeline_tag": "image-text-to-text",
         "lastModified": "",
-        "link": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano"
+        "link": "https://huggingface.co/LPFchan/Qwen4-35B-A3B-Multilingual-Fix-LoRA"
       }
     ]
   },
@@ -888,7 +958,7 @@
       {
         "id": "Vyber07/cyber-security",
         "author": "Vyber07",
-        "likes": 2778,
+        "likes": 2754,
         "downloads": 146407,
         "tags": [
           "task_categories:text-generation",
@@ -925,7 +995,7 @@
       {
         "id": "google/physical-engineerings-last-exam",
         "author": "google",
-        "likes": 515,
+        "likes": 482,
         "downloads": 816790,
         "tags": [
           "benchmark:official",
@@ -961,7 +1031,7 @@
       {
         "id": "nvidia/simready-assets",
         "author": "nvidia",
-        "likes": 2060,
+        "likes": 2037,
         "downloads": 2085419,
         "tags": [
           "license:cc-by-4.0",
@@ -974,7 +1044,7 @@
       {
         "id": "harness-hub/UltraTerminal",
         "author": "harness-hub",
-        "likes": 293,
+        "likes": 263,
         "downloads": 14829,
         "tags": [
           "language:en",
@@ -1007,7 +1077,7 @@
       {
         "id": "commoncrawl/atlantic-cc-v1.0",
         "author": "commoncrawl",
-        "likes": 198,
+        "likes": 171,
         "downloads": 16662,
         "tags": [
           "task_categories:text-generation",
@@ -1032,7 +1102,7 @@
       {
         "id": "LumineResearch/Lumine2-data",
         "author": "LumineResearch",
-        "likes": 266,
+        "likes": 243,
         "downloads": 29226,
         "tags": [
           "language:zh",
@@ -1057,7 +1127,7 @@
       {
         "id": "liumindmind/Fable-Kawaii-3D-ThreeJS",
         "author": "liumindmind",
-        "likes": 268,
+        "likes": 236,
         "downloads": 35074,
         "tags": [
           "task_categories:text-generation",
@@ -1093,7 +1163,7 @@
       {
         "id": "ArnieRamesh/CounterStrike-Dataset",
         "author": "ArnieRamesh",
-        "likes": 263,
+        "likes": 232,
         "downloads": 32176,
         "tags": [
           "task_categories:reinforcement-learning",
@@ -1128,7 +1198,7 @@
       {
         "id": "RPGForgeAI/librivox-character-voices",
         "author": "RPGForgeAI",
-        "likes": 190,
+        "likes": 163,
         "downloads": 2501,
         "tags": [
           "task_categories:text-to-speech",
@@ -1157,7 +1227,7 @@
       {
         "id": "nvidia/USDCraft-Daily-10K",
         "author": "nvidia",
-        "likes": 187,
+        "likes": 160,
         "downloads": 97832,
         "tags": [
           "task_categories:robotics",
@@ -1185,7 +1255,7 @@
       {
         "id": "poseljacob/tweet-human-vs-ai-v5",
         "author": "poseljacob",
-        "likes": 231,
+        "likes": 206,
         "downloads": 3448,
         "tags": [
           "task_categories:text-classification",
@@ -1200,7 +1270,7 @@
       {
         "id": "LiquidAI/audio-fc",
         "author": "LiquidAI",
-        "likes": 191,
+        "likes": 162,
         "downloads": 1246,
         "tags": [
           "benchmark:official",
@@ -1259,7 +1329,7 @@
       {
         "id": "Angais/pixel-art-atlas-1.4m",
         "author": "Angais",
-        "likes": 901,
+        "likes": 871,
         "downloads": 89962,
         "tags": [
           "task_categories:text-to-image",
@@ -1285,7 +1355,7 @@
       {
         "id": "PrevisWorld/PrevisWorld",
         "author": "PrevisWorld",
-        "likes": 164,
+        "likes": 143,
         "downloads": 1160,
         "tags": [
           "license:cc-by-nc-4.0",
@@ -1298,7 +1368,7 @@
       {
         "id": "TheAgenticDataCompany/open-yap-1k",
         "author": "TheAgenticDataCompany",
-        "likes": 403,
+        "likes": 373,
         "downloads": 8141,
         "tags": [
           "task_categories:audio-to-audio",
@@ -1326,7 +1396,7 @@
       {
         "id": "MoreThought/Fable-5.1-Max-Reasoning-Filtered-10000x",
         "author": "MoreThought",
-        "likes": 661,
+        "likes": 634,
         "downloads": 4453,
         "tags": [
           "task_categories:text-generation",
@@ -1373,7 +1443,7 @@
       {
         "id": "HuggingFaceFW/fineweb",
         "author": "HuggingFaceFW",
-        "likes": 3499,
+        "likes": 3474,
         "downloads": 440395,
         "tags": [
           "task_categories:text-generation",
@@ -1399,7 +1469,7 @@
       {
         "id": "SeerRay-Lab/TAE-Bench",
         "author": "SeerRay-Lab",
-        "likes": 195,
+        "likes": 162,
         "downloads": 1224,
         "tags": [
           "task_categories:image-text-to-text",
@@ -1421,7 +1491,7 @@
       {
         "id": "ccore/ThreeJS-3D-Scenes-v2",
         "author": "ccore",
-        "likes": 274,
+        "likes": 255,
         "downloads": 8713,
         "tags": [
           "task_categories:text-generation",
