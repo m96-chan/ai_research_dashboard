@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-28T00:00:25.724Z",
+  "updatedAt": "2026-12-28T01:00:28.843Z",
   "models": {
     "count": 30,
     "items": [
       {
         "id": "zai-org/GLM-5.4",
         "author": "zai-org",
-        "likes": 1063,
+        "likes": 1069,
         "downloads": 14124,
         "tags": [
           "transformers",
@@ -30,7 +30,7 @@
       {
         "id": "meta-models/Muse-Glimmer-1.5-30B",
         "author": "meta-models",
-        "likes": 2167,
+        "likes": 2180,
         "downloads": 83905,
         "tags": [
           "transformers",
@@ -52,7 +52,7 @@
       {
         "id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
         "author": "mistralai",
-        "likes": 2961,
+        "likes": 2967,
         "downloads": 52407,
         "tags": [
           "vLLM",
@@ -118,7 +118,7 @@
       {
         "id": "Qwen/Qwen4-35B-A3B",
         "author": "Qwen",
-        "likes": 11970,
+        "likes": 11975,
         "downloads": 567520,
         "tags": [
           "transformers",
@@ -138,7 +138,7 @@
       {
         "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
         "author": "deepseek-ai",
-        "likes": 5316,
+        "likes": 5321,
         "downloads": 235891,
         "tags": [
           "transformers",
@@ -162,7 +162,7 @@
       {
         "id": "FermionResearch/Neutrino-2",
         "author": "FermionResearch",
-        "likes": 625,
+        "likes": 627,
         "downloads": 12050,
         "tags": [
           "neutrino2",
@@ -199,7 +199,7 @@
       {
         "id": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
         "author": "nvidia",
-        "likes": 1222,
+        "likes": 1228,
         "downloads": 22136,
         "tags": [
           "transformers",
@@ -228,7 +228,7 @@
       {
         "id": "TelegramMessenger/TinyASR",
         "author": "TelegramMessenger",
-        "likes": 603,
+        "likes": 620,
         "downloads": 0,
         "tags": [
           "tinyasr",
@@ -327,7 +327,7 @@
       {
         "id": "ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF",
         "author": "ISTA-DASLab",
-        "likes": 585,
+        "likes": 595,
         "downloads": 1166392,
         "tags": [
           "gguf",
@@ -356,7 +356,7 @@
       {
         "id": "inclusionAI/Ling-3.3-flash",
         "author": "inclusionAI",
-        "likes": 444,
+        "likes": 448,
         "downloads": 2934,
         "tags": [
           "safetensors",
@@ -377,7 +377,7 @@
       {
         "id": "tencent/Hy4.1-flash",
         "author": "tencent",
-        "likes": 465,
+        "likes": 474,
         "downloads": 6320,
         "tags": [
           "transformers",
@@ -400,33 +400,9 @@
         "link": "https://huggingface.co/tencent/Hy4.1-flash"
       },
       {
-        "id": "unsloth/Muse-Glimmer-1.5-30B-GGUF",
-        "author": "unsloth",
-        "likes": 1073,
-        "downloads": 3765139,
-        "tags": [
-          "transformers",
-          "gguf",
-          "unsloth",
-          "meta",
-          "muse_glimmer",
-          "image-text-to-text",
-          "arxiv:2504.13181",
-          "base_model:meta-models/Muse-Glimmer-1.5-30B",
-          "base_model:quantized:meta-models/Muse-Glimmer-1.5-30B",
-          "license:apache-2.0",
-          "endpoints_compatible",
-          "region:us",
-          "conversational"
-        ],
-        "pipeline_tag": "image-text-to-text",
-        "lastModified": "",
-        "link": "https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF"
-      },
-      {
         "id": "Lightricks/LTX-2.5",
         "author": "Lightricks",
-        "likes": 17603,
+        "likes": 17613,
         "downloads": 3776294,
         "tags": [
           "diffusion-single-file",
@@ -464,9 +440,58 @@
         "link": "https://huggingface.co/Lightricks/LTX-2.5"
       },
       {
+        "id": "unsloth/Muse-Glimmer-1.5-30B-GGUF",
+        "author": "unsloth",
+        "likes": 1080,
+        "downloads": 3765139,
+        "tags": [
+          "transformers",
+          "gguf",
+          "unsloth",
+          "meta",
+          "muse_glimmer",
+          "image-text-to-text",
+          "arxiv:2504.13181",
+          "base_model:meta-models/Muse-Glimmer-1.5-30B",
+          "base_model:quantized:meta-models/Muse-Glimmer-1.5-30B",
+          "license:apache-2.0",
+          "endpoints_compatible",
+          "region:us",
+          "conversational"
+        ],
+        "pipeline_tag": "image-text-to-text",
+        "lastModified": "",
+        "link": "https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF"
+      },
+      {
+        "id": "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
+        "author": "nvidia",
+        "likes": 465,
+        "downloads": 122439,
+        "tags": [
+          "llama.cpp",
+          "gguf",
+          "nvidia",
+          "nemotron-labs",
+          "dory",
+          "text-generation",
+          "en",
+          "dataset:nvidia/nemotron-post-training-v3",
+          "dataset:nvidia/nemotron-pre-training-datasets",
+          "arxiv:2610.12582",
+          "license:other",
+          "endpoints_compatible",
+          "region:us",
+          "conversational"
+        ],
+        "pipeline_tag": "text-generation",
+        "lastModified": "",
+        "link": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF"
+      },
+      {
         "id": "AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
         "author": "AtomicChat",
-        "likes": 1244,
+        "likes": 1251,
         "downloads": 4688284,
         "tags": [
           "gguf",
@@ -497,34 +522,9 @@
         "link": "https://huggingface.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF"
       },
       {
-        "id": "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
-        "author": "nvidia",
-        "likes": 458,
-        "downloads": 122439,
-        "tags": [
-          "llama.cpp",
-          "gguf",
-          "nvidia",
-          "nemotron-labs",
-          "dory",
-          "text-generation",
-          "en",
-          "dataset:nvidia/nemotron-post-training-v3",
-          "dataset:nvidia/nemotron-pre-training-datasets",
-          "arxiv:2610.12582",
-          "license:other",
-          "endpoints_compatible",
-          "region:us",
-          "conversational"
-        ],
-        "pipeline_tag": "text-generation",
-        "lastModified": "",
-        "link": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF"
-      },
-      {
         "id": "LoyalAI/loyal-6gb",
         "author": "LoyalAI",
-        "likes": 1135,
+        "likes": 1140,
         "downloads": 535811,
         "tags": [
           "gguf",
@@ -547,7 +547,7 @@
       {
         "id": "neuphonic/neutts-mini-1",
         "author": "neuphonic",
-        "likes": 447,
+        "likes": 452,
         "downloads": 9539,
         "tags": [
           "gguf",
@@ -575,7 +575,7 @@
       {
         "id": "apple/FLiTo",
         "author": "apple",
-        "likes": 1102,
+        "likes": 1106,
         "downloads": 102513,
         "tags": [
           "ml-flito",
@@ -596,7 +596,7 @@
       {
         "id": "unsloth/Qwen4-35B-A3B-GGUF",
         "author": "unsloth",
-        "likes": 4938,
+        "likes": 4948,
         "downloads": 46486217,
         "tags": [
           "gguf",
@@ -619,7 +619,7 @@
       {
         "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
         "author": "AtomicChat",
-        "likes": 5128,
+        "likes": 5137,
         "downloads": 19971665,
         "tags": [
           "gguf",
@@ -643,7 +643,7 @@
       {
         "id": "ISTA-DASLab/NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-GGUF",
         "author": "ISTA-DASLab",
-        "likes": 297,
+        "likes": 303,
         "downloads": 528057,
         "tags": [
           "gguf",
@@ -673,7 +673,7 @@
       {
         "id": "ISTA-DASLab/DeepSeek-V4.1-Flash-1214-GSQ-RCO-GGUF",
         "author": "ISTA-DASLab",
-        "likes": 349,
+        "likes": 357,
         "downloads": 2319254,
         "tags": [
           "gguf",
@@ -698,9 +698,32 @@
         "link": "https://huggingface.co/ISTA-DASLab/DeepSeek-V4.1-Flash-1214-GSQ-RCO-GGUF"
       },
       {
+        "id": "facebook/ActionMeshV2",
+        "author": "facebook",
+        "likes": 377,
+        "downloads": 2868,
+        "tags": [
+          "safetensors",
+          "custom",
+          "video-to-4D",
+          "4d",
+          "animation",
+          "mesh",
+          "gaussian-splatting",
+          "image-to-3d",
+          "en",
+          "arxiv:2612.29558",
+          "license:other",
+          "region:us"
+        ],
+        "pipeline_tag": "image-to-3d",
+        "lastModified": "",
+        "link": "https://huggingface.co/facebook/ActionMeshV2"
+      },
+      {
         "id": "black-forest-labs/flux-3-image-klein-comfy",
         "author": "black-forest-labs",
-        "likes": 6057,
+        "likes": 6065,
         "downloads": 1174928,
         "tags": [
           "diffusion-single-file",
@@ -722,32 +745,9 @@
         "link": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy"
       },
       {
-        "id": "facebook/ActionMeshV2",
-        "author": "facebook",
-        "likes": 370,
-        "downloads": 2868,
-        "tags": [
-          "safetensors",
-          "custom",
-          "video-to-4D",
-          "4d",
-          "animation",
-          "mesh",
-          "gaussian-splatting",
-          "image-to-3d",
-          "en",
-          "arxiv:2612.29558",
-          "license:other",
-          "region:us"
-        ],
-        "pipeline_tag": "image-to-3d",
-        "lastModified": "",
-        "link": "https://huggingface.co/facebook/ActionMeshV2"
-      },
-      {
         "id": "Zyphra/ZONOS3-Small",
         "author": "Zyphra",
-        "likes": 270,
+        "likes": 275,
         "downloads": 91850,
         "tags": [
           "zonos3",
@@ -917,7 +917,7 @@
       {
         "id": "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
         "author": "nvidia",
-        "likes": 318,
+        "likes": 322,
         "downloads": 7023,
         "tags": [
           "transformers",
@@ -944,7 +944,7 @@
       {
         "id": "ideogram-ai/Ideogram-4.6-dev-Comfy",
         "author": "ideogram-ai",
-        "likes": 1886,
+        "likes": 1894,
         "downloads": 613972,
         "tags": [
           "diffusion-single-file",
@@ -963,7 +963,7 @@
       {
         "id": "Sauers/daughter-eim1",
         "author": "Sauers",
-        "likes": 260,
+        "likes": 267,
         "downloads": 2932,
         "tags": [
           "pytorch",
@@ -982,7 +982,7 @@
       {
         "id": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
         "author": "ISTA-DASLab",
-        "likes": 2866,
+        "likes": 2875,
         "downloads": 7684527,
         "tags": [
           "gguf",
@@ -1008,7 +1008,7 @@
       {
         "id": "DataifyResearch/Minimax-h3_Singularity_V3",
         "author": "DataifyResearch",
-        "likes": 496,
+        "likes": 502,
         "downloads": 739053,
         "tags": [
           "minimax-h3",
@@ -1034,7 +1034,7 @@
       {
         "id": "aimar00/OpenFrontier-10K",
         "author": "aimar00",
-        "likes": 651,
+        "likes": 654,
         "downloads": 4090,
         "tags": [
           "task_categories:text-generation",
@@ -1071,7 +1071,7 @@
       {
         "id": "maurienne-ai/annas_archive_index_2026-02-08_parquet",
         "author": "maurienne-ai",
-        "likes": 407,
+        "likes": 418,
         "downloads": 32858,
         "tags": [
           "license:other",
@@ -1096,7 +1096,7 @@
       {
         "id": "nvidia/simready-assets",
         "author": "nvidia",
-        "likes": 2957,
+        "likes": 2965,
         "downloads": 2873734,
         "tags": [
           "license:cc-by-4.0",
@@ -1109,7 +1109,7 @@
       {
         "id": "google/physical-engineerings-last-exam",
         "author": "google",
-        "likes": 874,
+        "likes": 876,
         "downloads": 825788,
         "tags": [
           "benchmark:official",
@@ -1145,7 +1145,7 @@
       {
         "id": "uchicagobooth/SWE-Decision",
         "author": "uchicagobooth",
-        "likes": 178,
+        "likes": 182,
         "downloads": 4967,
         "tags": [
           "task_categories:text-classification",
@@ -1173,7 +1173,7 @@
       {
         "id": "cyberplayground-bench/cyberplayground",
         "author": "cyberplayground-bench",
-        "likes": 373,
+        "likes": 379,
         "downloads": 19677,
         "tags": [
           "language:en",
@@ -1205,7 +1205,7 @@
       {
         "id": "harness-hub/UltraTerminal",
         "author": "harness-hub",
-        "likes": 1006,
+        "likes": 1010,
         "downloads": 100182,
         "tags": [
           "language:en",
@@ -1239,7 +1239,7 @@
       {
         "id": "DSFFGFG456/fable-5-coding-and-debugging-traces",
         "author": "DSFFGFG456",
-        "likes": 509,
+        "likes": 512,
         "downloads": 13307,
         "tags": [
           "task_categories:text-generation",
@@ -1278,7 +1278,7 @@
       {
         "id": "lllab/LLScenes",
         "author": "lllab",
-        "likes": 197,
+        "likes": 204,
         "downloads": 24742,
         "tags": [
           "license:other",
@@ -1293,7 +1293,7 @@
       {
         "id": "maurienne-ai/annas_archive_index_2026-02-08_raw",
         "author": "maurienne-ai",
-        "likes": 167,
+        "likes": 172,
         "downloads": 3701,
         "tags": [
           "license:other",
@@ -1309,7 +1309,7 @@
       {
         "id": "bones-studio/seed",
         "author": "bones-studio",
-        "likes": 1227,
+        "likes": 1231,
         "downloads": 24793,
         "tags": [
           "task_categories:robotics",
@@ -1342,7 +1342,7 @@
       {
         "id": "r3nzsec/air-ds-2026-001-artex-mizan-chain",
         "author": "r3nzsec",
-        "likes": 719,
+        "likes": 721,
         "downloads": 16984,
         "tags": [
           "language:en",
@@ -1368,7 +1368,7 @@
       {
         "id": "MUNightmare/MUEcontent",
         "author": "MUNightmare",
-        "likes": 95,
+        "likes": 101,
         "downloads": 3338,
         "tags": [
           "license:mit",
@@ -1391,7 +1391,7 @@
       {
         "id": "ILSVRC/imagenet-1k",
         "author": "ILSVRC",
-        "likes": 1875,
+        "likes": 1878,
         "downloads": 94380,
         "tags": [
           "task_categories:image-classification",
@@ -1421,7 +1421,7 @@
       {
         "id": "WhitzardAgent/CyberSecurity-1M",
         "author": "WhitzardAgent",
-        "likes": 636,
+        "likes": 639,
         "downloads": 3887,
         "tags": [
           "task_categories:text-generation",
@@ -1460,7 +1460,7 @@
       {
         "id": "TheAgenticDataCompany/open-yap-1k",
         "author": "TheAgenticDataCompany",
-        "likes": 937,
+        "likes": 940,
         "downloads": 10329,
         "tags": [
           "task_categories:audio-to-audio",
@@ -1488,7 +1488,7 @@
       {
         "id": "MoreThought/Fable-5.1-Max-Reasoning-Filtered-10000x",
         "author": "MoreThought",
-        "likes": 1203,
+        "likes": 1207,
         "downloads": 5372,
         "tags": [
           "task_categories:text-generation",
@@ -1535,7 +1535,7 @@
       {
         "id": "harness-hub/UltraCyber",
         "author": "harness-hub",
-        "likes": 627,
+        "likes": 631,
         "downloads": 8826,
         "tags": [
           "language:en",
@@ -1564,7 +1564,7 @@
       {
         "id": "codepawl/simready-glb",
         "author": "codepawl",
-        "likes": 131,
+        "likes": 139,
         "downloads": 57205,
         "tags": [
           "license:cc-by-4.0",
@@ -1592,7 +1592,7 @@
       {
         "id": "HuggingFaceFW/fineweb",
         "author": "HuggingFaceFW",
-        "likes": 4052,
+        "likes": 4056,
         "downloads": 543208,
         "tags": [
           "task_categories:text-generation",
